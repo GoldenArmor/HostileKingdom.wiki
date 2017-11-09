@@ -1,3 +1,11 @@
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/hostilekingdom_intro_text.png)
+
+
+
+
+
 # **Introduction**
 
 

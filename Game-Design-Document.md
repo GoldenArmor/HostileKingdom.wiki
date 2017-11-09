@@ -1,7 +1,7 @@
-**Introduction**
+# **Introduction**
 
 
-**Overview**
+## **Overview**
 
 
 **Type:** Strategy 
@@ -30,7 +30,7 @@
 
  
  
-**Types of fun**
+## **Types of fun**
 
 
 **Discovery**
@@ -53,7 +53,7 @@
 
 
 
-**Positive and negative feedback**
+## **Positive and negative feedback**
 
 
 **Positive feedback:**
@@ -95,7 +95,7 @@
 
 
  
-**Functional rules**
+## **Functional rules**
 
 **Start rules**
 We will start next to the tavern with x coins to buy the cards we want (units and items), when we go out of the village we will enter the hostile zone
@@ -110,19 +110,23 @@ To finish the level we should eliminate the boss that will make the story contin
 
 
 
-**Gameplay:**
+## **Gameplay:**
+
+
 The objective of the game is to explore the map, with the help of our hero and his units that accompany him, during the exploration our hero will find enemies of all kinds (Goblins, Bandits, Mercenaries, Witches)
 During your trip you can unlock new units to make a stronger team.
 
 
  
  
-**Synopsis**
+## **Synopsis**
+
+
 
 The Zaku mercenary hired by the noble of a village, to hunt down the necromancer who has been poisoning the waters and rotting the crops. Men and creatures will join Zaku in order to expel the evil forces from Rambel's kingdom.
 
 
-**Mechanics**
+## **Mechanics**
 
 
 **List of mechanics and dynamics in the game**
@@ -157,7 +161,7 @@ The Zaku mercenary hired by the noble of a village, to hunt down the necromancer
  
 
 
-**Cameras**
+## **Cameras**
 
 
 **Camera** is going to be situated in top view , so it’s going to follow the player around the world also we can move the camera around all them map only moving the mouse in the screen.
@@ -166,15 +170,18 @@ The Zaku mercenary hired by the noble of a village, to hunt down the necromancer
  
  
  
-Flow y microflow
-Flow: The main flow of the game will be to get as much gold as possible in order to unlock all the cards knowing that if you lose, you will lose gold.
-
-Microflow: There will be special enemy units that ambush our units that will have to choose fast and precise situations, to lose the minimum units.
-The use of special cards will accelerate combat
- 
- 
+## **Flow and microflow**
 
 
+**Flow:** The main flow of the game will be to get as much gold as possible in order to unlock all the cards knowing that if you lose, you will lose gold.
+
+
+
+**Microflow:** There will be special enemy units that ambush our units that will have to choose fast and precise situations, to lose the minimum units. The use of special cards will accelerate combat
+ 
+ 
+
+
  
  
  
@@ -183,7 +190,7 @@ The use of special cards will accelerate combat
  
  
  
-**Controls**
+## **Controls**
 
 
 **Move the camera:**
@@ -237,7 +244,7 @@ The use of special cards will accelerate combat
  
  
  
-**Screens**
+## **Screens**
 
 
 **Main Menu**
@@ -255,7 +262,7 @@ The use of special cards will accelerate combat
 **Screens main buttons**
 
 
-**Exit Game Button**
+## **Exit Game Button**
 Start Button.
 
 
@@ -269,7 +276,7 @@ Options and selection buttons.
 
 
  
-**Level Map**
+## **Level Map**
 
 
  
@@ -282,10 +289,10 @@ Options and selection buttons.
  
  
  
-**Game Elements**
+## **Game Elements**
 
 
-**User Interface**
+## **User Interface**
 
 
 
@@ -294,7 +301,7 @@ Options and selection buttons.
  
  
  
-**Level Mechanics**
+## **Level Mechanics**
 
 
 **Start:** 
@@ -309,17 +316,11 @@ When he finish of picking the cards the game will begin in the first Area of the
 
 In the adventure where are going to have a few characters that they are going to follow us in the game 
 
-* **Soldier**
-
-
-Soldier, ally with a moderate life and a moderate damage, will be useful for gank in the fights
+* **Soldier** Soldier, ally with a moderate life and a moderate damage, will be useful for gank in the fights
 
 
 
-* **Archer**
-
-
-Archer, ally with little life but with a high damage that will be a very good option for the agreed matches
+* **Archer** Archer, ally with little life but with a high damage that will be a very good option for the agreed matches
 
 
  
@@ -329,26 +330,20 @@ Archer, ally with little life but with a high damage that will be a very good op
 **Enemy Melee:**They will see different enemies that will attack closely, with similar patterns, see the hero and his allies, then attack the one that is closer 
 
 
-* **Werewolf**
+* **Werewolf** Very agile enemy, will approach the allied units at high speed and cause significant damage
 
 
-Very agile enemy, will approach the allied units at high speed and cause significant damage
+* **Goblins** Close attacks, weaker enemies, are in the first area from the first camp, usually go together. Quick movements towards the units.
 
 
-* **Goblins**
-
-
-Close attacks, weaker enemies, are in the first area from the first camp, usually go together. Quick movements towards the units.
-
-
-**Distance enemy:**They will see different enemies that will attack in the distance, the will attack the one that is more closer 
+**Distance enemy:** They will see different enemies that will attack in the distance, the will attack the one that is more closer 
 
 
 * **Goblin archer**
 weak enemy but quickly in attacks from a distance, is never alone and can cause critical damage to our units
 
 
-**Types of player** 
+## **Types of player** 
 * **Explorer:** 
 
 During the adventure you can explore freely in the area and there will be different collectibles (letters and gold)
@@ -359,7 +354,7 @@ During the adventure you can explore freely in the area and there will be differ
 There will be battles with different types of enemies, units must be sacrificed during certain battles
 
 
-**Level Mechanics**
+## **Level Mechanics**
 
 
 
@@ -393,7 +388,7 @@ The mechanics will be introduced during the tutorial but will have a greater wei
 
 
 
-**Level 1**
+## **Level 1**
 
 
 **Environment Description**

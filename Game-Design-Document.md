@@ -118,7 +118,7 @@ To finish the level we should eliminate the boss that will make the story contin
 
 
 
-## **Gameplay:**
+## **Gameplay**
 
 
 The objective of the game is to explore the map, with the help of our hero and his units that accompany him, during the exploration our hero will find enemies of all kinds (Goblins, Bandits, Mercenaries, Witches)

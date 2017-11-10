@@ -24,3 +24,7 @@ It's going to be a game a little hard , so we made and equal feedback
 * If we do not complete the secondary tasks we can receive a penalty.
 
 * Rebooting save point will make us lose gold.
+
+* If you send a single unit to explore, surely die
+
+* If you die you lost gold 

@@ -12,6 +12,9 @@ It's going to be a game a little hard , so we made and equal feedback
 
 * Level up the units of the group.
 
+* We will discover new treasures than will containes gold and maybe a new card.
+
+
 **Negative feedback:**
 
 * If a unit dies, it must be bought again in the tavern.

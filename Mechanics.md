@@ -27,14 +27,33 @@ To perform the attack action there must be at least one unit selected, when sele
 
 **Camera** 
 
+
 Movements will be performed by moving the mouse around the game screen to be able to explore the map freely.
 
-**Camera pan:** By clicking the center wheel of the mouse you will be able to pan the camera with a movement of 360 degrees, to have a vision of the field.
+**Camera pan:** 
 
-**Camera zoom:** By touching the center wheel of the mouse the camera can zoom from top to bottom.
 
-**Use of cards:** The use of cards during the combat, will be done by clicking on the card of each unit to activate the individual enhancer of each of them that will last a limited time.
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/mec_camerapan.PNG)
 
-**Cameras**
+
+By clicking the center wheel of the mouse you will be able to pan the camera with a movement of 360 degrees, to have a vision of the field.
+
+**Camera zoom:** 
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/mec_camerazoom.PNG)
+
+
+By touching the center wheel of the mouse the camera can zoom from top to bottom.
+
+**Use of cards:** 
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/mec_useofcards.PNG)
+
+The use of cards during the combat, will be done by clicking on the card of each unit to activate the individual enhancer of each of them that will last a limited time.
+
+## **Cameras**
+
+
 
 Camera is going to be situated in top view , so it’s going to follow the player around the world also we can move the camera around all them map only moving the mouse in the screen.

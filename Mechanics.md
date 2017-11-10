@@ -57,3 +57,35 @@ The use of cards during the combat, will be done by clicking on the card of each
 
 
 Camera is going to be situated in top view , so it’s going to follow the player around the world also we can move the camera around all them map only moving the mouse in the screen.
+
+## **Controls**
+
+**Move the camera**
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/controls_camera.PNG)
+
+**Select**
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/controls_select.PNG)
+
+**Move / Attack**
+
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/controls_move.PNG)
+
+
+**Zoom and rotate camera**
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/controls_zoom.PNG)
+
+**Cards**
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/controsl_cards.PNG)
+
+
+  
+
+ 

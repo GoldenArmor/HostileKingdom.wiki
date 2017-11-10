@@ -1,6 +1,6 @@
 It's going to be a game a little hard , so we made and equal feedback  
 
-Positive feedback:
+**Positive feedback:**
 
 * Gold will be won for each fight.
 
@@ -12,7 +12,7 @@ Positive feedback:
 
 * Level up the units of the group.
 
-Negative feedback:
+**Negative feedback:**
 
 * If a unit dies, it must be bought again in the tavern.
 

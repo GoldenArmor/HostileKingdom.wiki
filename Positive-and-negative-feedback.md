@@ -1,4 +1,4 @@
-Positive and negative feedback
+It's going to be a game a little hard , so we made and equal feedback  
 
 Positive feedback:
 

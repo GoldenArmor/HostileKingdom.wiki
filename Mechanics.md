@@ -6,17 +6,28 @@
 
 **Moving:** 
 
-the player will be able to move in all directions clicking in the screen.
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/mec_movement.PNG)
+
+The player will be able to move in all directions clicking in the screen.
 
 **Select:** 
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/mec_select.PNG)
 
 With the left click will select allied units to perform different actions.
 
 **Basic attack:** 
 
-attack that will hurt the enemies , the normal ones don’t die with one hit.
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/mec_attack.PNG)
 
-**Camera** movements will be performed by moving the mouse around the game screen to be able to explore the map freely.
+
+
+To perform the attack action there must be at least one unit selected, when selected, right click on the enemy unit to move the unit for the attack.
+
+**Camera** 
+
+Movements will be performed by moving the mouse around the game screen to be able to explore the map freely.
 
 **Camera pan:** By clicking the center wheel of the mouse you will be able to pan the camera with a movement of 360 degrees, to have a vision of the field.
 

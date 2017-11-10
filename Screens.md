@@ -1,4 +1,25 @@
- ## Main Menu
+## **Navigation Controls**
+
+
+
+Now we are going to see how to move around the differents screens in the game.
+
+
+### **PC**
+
+
+**KeyBoard**
+
+* Move the mouse and click for select in the title screen.
+
+
+* ESCAPE to go back.
+
+
+* ENTER in the options screens to confirm options.
+
+
+## Main Menu
 
 Option1
 

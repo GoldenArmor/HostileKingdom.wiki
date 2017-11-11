@@ -17,6 +17,9 @@
 - Level up the units of the group.
 
 
+- Look for all the chests.
+
+
 **Negative feedback:**
 
 
@@ -30,3 +33,4 @@
 
 
 - Rebooting save point will make us lose gold.
+

@@ -54,6 +54,8 @@ The use of cards during the combat, will be done by clicking on the card of each
 
 ## **Cameras**
 
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/camara.png)
+
 
 
 Camera is going to be situated in top view , so it’s going to follow the player around the world also we can move the camera around all them map only moving the mouse in the screen.

@@ -127,7 +127,7 @@ These skeletons have been revived with white light, to help relatives in their w
 The main items of the game will be the cards to help our hero in the battles
 
 
-### units cards
+### Units cards
 
 
 ![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/unids_cards.png)
@@ -137,6 +137,10 @@ The main items of the game will be the cards to help our hero in the battles
 These cards can be purchased in the tavern by coins, a card is equal to a unit that accompanies us, we can choose a maximum of 5 cards, one of them will always be our hero, these cards can be improved so that their attack, defense, normal armor, magic armor will be increased. The improvements will vary according to the letter we want to improve, the simplest will cost 100 gold and the complex 500.
 
 
-### items cards
+### Items cards
 
 
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/items_cards.png)
+
+
+These cards will be used during the combats to give life to all the units, they will vary in their power they will be able to cure 25%, 50% or 75%, there will also be letters so that the heore can revive during the combat if he dies

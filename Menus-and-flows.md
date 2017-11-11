@@ -33,6 +33,16 @@ Option1
 ![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/screen_options.PNG)
 
 
+Options and selection buttons.
+
+
+**Slider:** bar that you can regulate to change the different volumes and brightness.
+
+
+
+**Graphics buttons:** 3 types of graphic selections that you can switch between theme, there is high medium and low.
+
+
 ## Screens Flow
 
 ![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/diagrama_1.png)

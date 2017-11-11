@@ -1,0 +1,29 @@
+## **Tutorial**
+
+
+## **Level 1**
+
+
+**Environment Description**
+
+
+It going to be all in the forest with two villages, it will be at night with …. And a lot of trees, ruins of abandoned villages, mountains , and a cementery. It will be a big forest with green colors but inside the forest there going to be camps of enemies. 
+
+
+**Stage 1**
+
+
+**Elements and mechanics introduced in stage:**
+* first cinematic.
+* introduction of the narrator 
+* introduction of the story 
+* introduction of the tavern and the cards 
+* The introduction of the village .
+* moving of the camera.
+* movement of the heroes 
+* select and deselect units
+* zoom the camera
+* introduction of the minimap 
+* introduction of the objectives 
+* The player appears near the tavern.
+* Some npc can talk with the player 

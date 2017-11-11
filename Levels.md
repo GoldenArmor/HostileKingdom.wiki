@@ -1,6 +1,9 @@
 ## **Tutorial**
 
 
+the player begins being introduced in a board where the narrator will indicate the most basic controls, there will be his first combat, when finishing this combat he will be automatically transported winged from the tavern of the first game.
+
+
 ## **Level 1**
 
 

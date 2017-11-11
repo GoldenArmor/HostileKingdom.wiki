@@ -20,16 +20,16 @@ To finish the level we should eliminate the boss that will make the story contin
 ## Constitutive Rules
 
 
-The loss of all the units will make us lose the game
+* The loss of all the units will make us lose the game
 
 
-With 100 gold coins we can improve some simple cards
-
-
-
-With 500 gold coins we can improve some advanced cards
+* With 100 gold coins we can improve some simple cards
 
 
 
-Secondary tasks will give us more gold
+* With 500 gold coins we can improve some advanced cards
+
+
+
+* Secondary tasks will give us more gold
 

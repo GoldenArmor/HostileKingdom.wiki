@@ -119,3 +119,24 @@ Allies very quickly to move but weak against many enemies.
 
 These skeletons have been revived with white light, to help relatives in their war against the dark forces, they are not corrupted and their cause is to give war even if they are dead.
 
+
+## Items
+
+
+
+The main items of the game will be the cards to help our hero in the battles
+
+
+### units cards
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/unids_cards.png)
+
+
+
+These cards can be purchased in the tavern by coins, a card is equal to a unit that accompanies us, we can choose a maximum of 5 cards, one of them will always be our hero, these cards can be improved so that their attack, defense, normal armor, magic armor will be increased. The improvements will vary according to the letter we want to improve, the simplest will cost 100 gold and the complex 500.
+
+
+### items cards
+
+

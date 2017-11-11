@@ -31,3 +31,11 @@ Option1
 Option1 
 
 ![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/screen_options.PNG)
+
+
+## Screens Flow
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/diagrama_1.png)
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Diagram_game.png)

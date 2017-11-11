@@ -1,6 +1,6 @@
 Welcome to the HostileKingdom wiki!
 
-
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/golden_intro.png)
 
 
 We are a group of young guys willing to make a video game

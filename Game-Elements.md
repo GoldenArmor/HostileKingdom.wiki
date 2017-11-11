@@ -41,6 +41,32 @@ The minimap tells us where you are looking at the camera at the moment, it will 
 In the tavern we will choose the letters of units and items to begin the adventure.
 
 
+### Map
+
+### First Area
+
+
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/map.png)
+
+
+### Villages
+
+
+there are 2 villages in the first area, they are connected by a dirt road so that the player does not get lost if he wants to get from the first town to the second, he is free to explore the area as he wants, he can choose to take different paths than the one found in the beginning of the first town
+
+
+### Enemy camp 
+
+
+the whole area works like a hostile site, with enemies hitting in the forest or waiting in their base camps, the player will realize that they have entered a dangerous zone because the camps will have their specific 3d models, within these will be groups of enemies .
+
+
+### Boss area
+
+
+The area of ​​the final boss is at the end of the map, the cemetery, the player can reach it at any time but it will cost him a lot to defeat him if he does not do the secondary tasks. If you follow the marked path you will get better cards to face the boss.
+
+
 ## Enemies 
 
 

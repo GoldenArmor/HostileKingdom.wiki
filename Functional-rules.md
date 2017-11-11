@@ -33,3 +33,7 @@ To finish the level we should eliminate the boss that will make the story contin
 
 * Secondary tasks will give us more gold
 
+
+
+## Implicit rules
+

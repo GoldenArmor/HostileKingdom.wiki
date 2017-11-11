@@ -64,7 +64,7 @@ Very agile enemy, will approach the allied units at high speed and cause signifi
 
 
 
-expelled from other kingdoms for being creatures that only know how to steal, plunder and murder, they settled in the forests of rambel with their small camps, usually in very large groups because they know that killing one person among several is an easy task
+expelled from other kingdoms for being creatures that only know how to steal, plunder and murder, they settled in the forests of Rambel with their small camps, usually in very large groups because they know that killing one person among several is an easy task
 
 
 
@@ -78,3 +78,44 @@ people who have been forced to return to life with a spell of black magic, these
 
 
 Close attacks, medium enemies , they can be alone or in a big group.
+
+
+## Allies
+
+
+In the adventure where are going to have a few characters that they are going to follow us in the game.
+
+
+**Soldier** 
+
+
+
+soldiers who have returned from their distant crusades of land to prevent the orca religion from expanding into different kingdoms, upon returning to their lands they have been found to be besieged by evil forces that have desperated from the forest, men who will give everything to protect to their families
+
+
+Ally with a moderate life and a moderate damage, will be useful for gank in the fights.
+
+
+**Archer**
+
+some of the best archers of the kingdom have returned to their homes after the revelion of the army of rambel, many soldiers were expelled for not having participated in the coup against the kings. These archers have returned to their homes but will have to fight a last battle to protect their families
+
+
+ Archer, ally with little life but with a high damage that will be a very good option for the agreed matches.
+
+
+**Redeemed goblin**
+
+
+Goblins that have not followed the bloody paths of their projectors and have wanted to integrate into the villages of Randem to help their inhabitants. They have joined the ranks of combat to defeat their projectors and try to redeem
+
+
+Allies very quickly to move but weak against many enemies.
+
+
+**Pure skeletons**
+
+
+
+These skeletons have been revived with white light, to help relatives in their war against the dark forces, they are not corrupted and their cause is to give war even if they are dead.
+

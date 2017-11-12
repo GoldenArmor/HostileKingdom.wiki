@@ -1,0 +1,4 @@
+The lands of rambel, are part of the continent of Racok, this continent is divided between countries and lands of kings and nobles, have been at war for centuries to expand their borders and their reigns, few kings get along with each other. But less than a century ago they had to unite to end the great demon Adamir, born of the darker dimensions created by Gods who hate humans.
+Adamir was summoned by several magicians and necromancers to try to start a revolt against one of the Rambel's kings, but the invocation escaped his understandings.
+Adamir was not a demon, he was a sacrificial god, if you wanted to pay him tribute you had to execute on an altar young people of pure blood, the blood that was spilled in his name was so great, that the gods banished him from his kingdom and locked him up because of his madness and his feasts of blood.
+Dorack one of the necromancers chiefs who invoke him is trying to open more portals for the kingdom of Rambel

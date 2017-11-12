@@ -6,6 +6,8 @@
 
 ![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/User_interface_explained.png)
 
+![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/dise%C3%B1o_ui_ingame2.png)
+
 **1**
 
 

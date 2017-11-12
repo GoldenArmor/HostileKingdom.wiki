@@ -1,9 +1,26 @@
 ## **Tutorial**
 
-## Environment Description**
+**Environment Description**
 
 
 the player begins being introduced in a board where the narrator will indicate the most basic controls, there will be his first combat, when finishing this combat he will be automatically transported winged from the tavern of the first game.
+
+**Elements and mechanics introduced in stage:**
+
+* introduction of the narrator 
+
+* select and deselect units
+
+* movement of the heroe 
+
+* movement of the camera.
+
+* zoom the camera
+
+
+
+
+
 
 
 ## **Level 1**
@@ -20,15 +37,11 @@ It going to be all in the forest with two villages, it will be at night with …
 
 **Elements and mechanics introduced in stage:**
 * first cinematic.
-* introduction of the narrator 
 * introduction of the story 
 * introduction of the tavern and the cards 
 * The introduction of the village .
-* moving of the camera.
-* movement of the heroes 
-* select and deselect units
-* zoom the camera
 * introduction of the minimap 
 * introduction of the objectives 
 * The player appears near the tavern.
 * Some npc can talk with the player 
+* Introduction of hard combats.

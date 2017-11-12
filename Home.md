@@ -36,4 +36,4 @@ facebook:
 
 
 
-# [Game Design Document](https://github.com/GoldenArmor/HostileKingdom/wiki/Game-Design-Document)
+# [Game Design Document](https://github.com/GoldenArmor/HostileKingdom/wiki/Index)

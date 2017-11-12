@@ -73,7 +73,7 @@ The area of ​​the final boss is at the end of the map, the cemetery, the pla
 
 
 
-**Enemy Melee:***
+**Enemy Melee:**
 
 They will see different enemies that will attack closely, with similar patterns, see the hero and his allies, then attack the one that is closer.
 

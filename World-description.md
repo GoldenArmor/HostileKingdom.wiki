@@ -24,7 +24,13 @@ The first area is divided into 2 important villages all surrounded by huge fores
 the palette will be throwing greenish tones, dark woods, in general rather dark colors, all this accompanied by a constant fog 
 
 
-**Architecture**
+## **Architecture**
 
 **Esthetics**
+
+All the environment models are low poly, and hand painted textures .We focus to have a cartoon 3d style.
+
+The colors of the game is green and brown colors 
+
+The enemies will have different colors than the environment.
 

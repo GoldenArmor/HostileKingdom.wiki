@@ -18,14 +18,14 @@ facebook:
 ## Contact of members
 
 
-**Programmer:** marcvallverdu2016@cev.com
+**Programmer:** marc.vallverdu.98@gmail.com
 
 
 
 **3d character designer and animator:**  benxie2016@cev.com
 
 
-**3d modeler:** albertocano2016@cev.com
+**3d modeler:** albertoc6g@hotmail.com
 
 
 

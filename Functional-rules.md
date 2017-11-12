@@ -37,3 +37,33 @@ To finish the level we should eliminate the boss that will make the story contin
 
 ## Implicit rules
 
+
+
+* The enemies will not be seen because they will not see because of the fog of war
+
+
+* Collecting gold will help us during the levels
+
+
+* It is advisable to perform the second tasks
+
+
+
+* The cards can be unlocked with money or carried out secondary tasks
+
+
+
+* If we improve the cards to the maximum level the game will be easier
+
+
+
+* The cards that are sold outside the villages are more expensive
+
+
+
+* It is recommended not to lose yourself in the forest
+
+
+
+* If the enemy surpasses us by many units it is better to flee
+

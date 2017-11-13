@@ -1,17 +1,7 @@
 Welcome to the HostileKingdom wiki!
 
-![](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/golden_intro.png)
+# Synopsis
 
-## Contact of members
+The Hostile Kingdom it's a sacred spread of lands with millions of strange creatures, 
 
-
-**Programmer:** marc.vallverdu.98@gmail.com
-
-
-**3D Character designer and animator:**  benzai001@gmail.com
-
-
-**3d Artist:** albertoc6g@hotmail.com
-
-
-**game designer:** victorlizaldre2016@cev.com
+Middle town, a small village in the center of the infinite forest, has a new visitor; an unknown knight who wants to be remembered for eternity. The infamous tavern of the village, The Poisoned Beer, is the meeting point of the best mercenaries, soldiers and weird inhabitants of the Kingdom. Of course, The Poisoned Beer is the place where the adventure begins, where the knight will find a group of drunken warriors & form a company to explore the lands of the Hostile Kingdom, fight the legendary creatures that live in there & be the most recognised people of all times...

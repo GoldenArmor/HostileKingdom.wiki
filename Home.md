@@ -22,7 +22,7 @@ facebook:
 
 
 
-**3d character designer and animator:**  benxie2016@cev.com
+**3d character designer and animator:**  benzai001@gmail.com
 
 
 **3d modeler:** albertoc6g@hotmail.com

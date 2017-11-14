@@ -13,6 +13,8 @@ The team will receive information about the position in the map of the necromanc
 
 ------
 
+# Objective
+
 The objective in the game is arrive to a concret point but there are lots of secondary objectives & a big map to explore that will let the player enjoy the fantasy world. 
 
 The player takes control of a 4 character squad in which every component can be controlled independently & changed in the Tavern which is available in every moment that the player is not fighting. The tavern lets the player change the team members, manage the money & acces to the game options. 

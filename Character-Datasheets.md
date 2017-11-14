@@ -12,7 +12,7 @@
 | Strong claws  |                         
 | Resistant     |    
 
-**Submissive Skeleton**
+**Submissive Being**
 
 ![ConceptArt](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Esqueleto.png "Skeleton")
 

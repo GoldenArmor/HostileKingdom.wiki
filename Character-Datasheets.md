@@ -14,7 +14,7 @@
 
 ------ 
 
-**Submissive Being**
+**Hungry Being**
 
 ![ConceptArt](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Esqueleto.png "Skeleton")
 

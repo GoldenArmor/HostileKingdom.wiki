@@ -8,5 +8,8 @@ The game has RTS-based mechanics, it means that will control the full army & eve
 
 The camera controller is placed in the sky with a wide view of the world, the player is a kind of god. This kind of view gives a range of posibilities quite interesting to make tactical combats. The movements of the camera are: 
 
-![CraneMovement](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Arrow_Cross.png "CraneMovement") **Crane:** This is the full axis movement which lets the player move the camera all along the world    forward, backward & laterals. It can be controlled by the keyboard with WASD keys or 
+**Crane:** This is the full axis movement which lets the player move the camera all along the world forward, backward & laterals. It can be controlled by the keyboard with WASD keys or placing the mouse in the screen border where we want to move the camera. 
+
+![CraneMovement](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Arrow_Cross.png "CraneMovement")
+![CraneMovement](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Keyboard_WASD.png "CraneMovement") 
 

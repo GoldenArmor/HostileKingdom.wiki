@@ -15,6 +15,8 @@ The team will receive information about the position in the map of the necromanc
 
 ## Game Flow
 
-The objective in the game is arrive to a concret point but there are lots of secondary objectives & a big map to explore that will let the player enjoy the fantasy world. 
+The objective of the game is arrive to an specific point but there are lots of secondary objectives & a big map to explore that will let the player enjoy the fantasy world. 
 
-The player takes control of a 4 character squad in which every component can be controlled independently & changed in the Tavern which is available in every moment that the player is not fighting. The tavern lets the player change the team members, manage the money & acces to the game options. 
+The player takes control of a 4 character squad in which every component can be controlled independently & changed in the Tavern/Management Menu which is available in every moment that the player is not fighting. The tavern lets the player change the team members, manage the money & acces to the game options. 
+
+Fights are automatic like an RTS combat style. Also every character has an special hability with cooldown than can be used everytime, the movement is independent for every playable unit, there will be moments during the gameplay that the player is forced to divide the team & control parallelly the units. 

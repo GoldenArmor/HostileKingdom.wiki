@@ -24,4 +24,24 @@
 | Clumsy        |                         
 | Fast Attacks  | 
 
--------          
+-------    
+
+## Company Members
+
+**Unknown Knight**
+
+| **Stats**     | 
+|:-------------:|                         
+| Relentless    |                         
+| Agile         |                         
+| strategist    | 
+
+------
+
+**The Heavy Drunk**
+
+| **Stats**     | 
+|:-------------:|                         
+| Very Resistant|                         
+| Brave         |                         
+| Slow          | 

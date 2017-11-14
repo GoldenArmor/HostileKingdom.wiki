@@ -10,7 +10,9 @@
 |:-------------:|                         
 | Really fast   |                         
 | Strong claws  |                         
-| Resistant     |    
+| Resistant     |   
+
+------ 
 
 **Submissive Being**
 
@@ -21,4 +23,5 @@
 | Common unit   |                         
 | Clumsy        |                         
 | Fast Attacks  | 
-                                  
+
+-------          

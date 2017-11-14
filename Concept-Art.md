@@ -1,8 +1,8 @@
-### First Environment Concept
+### Cementery Concept
 
 ![Environment](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_iglesia.png "Environment")
 
-### Second Environment Concept
+### Village Concept
 
 ![Environment](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Enviroment.png "Environment")
 

@@ -45,3 +45,15 @@
 | Very Resistant|                         
 | Brave         |                         
 | Slow          | 
+
+------
+
+**Weird Hermit**
+
+| **Stats**     | 
+|:-------------:|                         
+| Smart         |                         
+| Calm          |                         
+| Mediocre      | 
+
+------

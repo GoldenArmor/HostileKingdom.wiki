@@ -10,4 +10,15 @@
 |:-------------:|                         
 | Really fast   |                         
 | Strong claws  |                         
-| Resistant     |                                      
+| Resistant     |    
+
+**Submissive Skeleton**
+
+![ConceptArt](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Esqueleto.png "Skeleton")
+
+| **Stats**     | 
+|:-------------:|                         
+| Common unit   |                         
+| Clumsy        |                         
+| Fast Attacks  | 
+                                  

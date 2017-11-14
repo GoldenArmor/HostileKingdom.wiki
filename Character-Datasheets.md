@@ -4,7 +4,7 @@
 
 **Giant Werewolf**  
 
-![ConceptArt] (https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Lobo.png "WereWolf") 
+![ConceptArt](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Lobo.png "WereWolf") 
 
 | **Stats**     | 
 |:-------------:|                         

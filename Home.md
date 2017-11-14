@@ -9,14 +9,14 @@ Middle town, a small village in the center of the Infinite Forest, has a new vis
 
 ### General Information
 
-* *Genre:* Fantasy, Action, RTS, RPG
+* **Genre:** Fantasy, Action, RTS, RPG
 
-* *Controls:* Mouse & Keyboard
+* **Controls:** Mouse & Keyboard
 
-* *View:* 3D Isometric 
+* **View:** 3D Isometric 
 
-* *Art Style:* Cartoon
+* **Art Style:** Cartoon
 
-* *Platform:* PC
+* **Platform:** PC
 
-* *Target:* International, [PEGI](http://www.pegi.info/en/index/ "PEGI") +12
+* **Target:** International, [PEGI](http://www.pegi.info/en/index/ "PEGI") +12

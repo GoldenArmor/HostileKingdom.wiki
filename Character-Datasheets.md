@@ -1,10 +1,10 @@
 **Giant Werewolf**   
 
 | **Stats**     | ![ConceptArt][WereWolf] |
-|:-------------:|        
-| Really fast   |         
-| Strong claws  |       
-| Resistant     |                       
+|:-------------:|                         |
+| Really fast   |                         |
+| Strong claws  |                         |
+| Resistant     |                         |               
 
 
 

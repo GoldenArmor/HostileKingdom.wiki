@@ -13,7 +13,7 @@ The team will receive information about the position in the map of the necromanc
 
 ------
 
-## Game Flow
+# Game Flow
 
 The objective of the game is arrive to an specific point but there are lots of secondary objectives & a big map to explore that will let the player enjoy the fantasy world. 
 

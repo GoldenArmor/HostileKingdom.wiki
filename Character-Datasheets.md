@@ -57,3 +57,11 @@
 | Mediocre      | 
 
 ------
+
+**Lost Noble**
+
+| **Stats**     | 
+|:-------------:|                         
+| Loyal         |                         
+| Fast          |                         
+| Multidisciplinar | 

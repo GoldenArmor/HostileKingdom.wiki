@@ -4,4 +4,4 @@ At the beggining of the game,the player is the unknown knight arriving to the Mi
 
 The objective in the game is arrive to a concret point but there are lots of secondary objectives & a big map to explore that will let the player enjoy the fantasy world. 
 
-The player takes control of a 4 characters squad in which every component can be controlled independently & changed in the Tavern
+The player takes control of a 4 character squad in which every component can be controlled independently & changed in the Tavern which is available in every moment that the player is not fighting. 

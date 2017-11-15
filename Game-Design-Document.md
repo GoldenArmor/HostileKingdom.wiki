@@ -11,6 +11,7 @@
     * [Concept Art][concepts]
     * [Mockups][mockups]
 
+[home]: https://github.com/GoldenArmor/HostileKingdom/wiki
 [story]: https://github.com/GoldenArmor/HostileKingdom/wiki/Story-&-Game-Flow
 [datasheets]: https://github.com/GoldenArmor/HostileKingdom/wiki/Character-Datasheets
 [mechanics]: https://github.com/GoldenArmor/HostileKingdom/wiki/Mechanics

@@ -33,3 +33,18 @@ The camera controller is placed in the sky with a wide view of the world, the pl
 ![Zoom](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Zoom.png "ZoomButton")
 
 ------
+
+### Unit Interaction
+
+The main mechanic system involves the player into the playable units behaviour which is fully controlled by the mouse, there are some mechanics/dynamics which are basic to enjoy the gameplay:
+
+------
+
+![Selection](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Selection_Icon.png "Selection")
+
+**Solo Selection:** We can click on every game unit to see its stats (in case of the enemies), or access its controller (in case of the playable units) to get full control of its behaviour. This action is called clicking the left button of the mouse. 
+
+![Selection](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Click.png "Selection")
+
+------
+

@@ -48,3 +48,16 @@ The main mechanic system involves the player into the playable units behaviour w
 
 ------
 
+![DragSelection](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Drag_Selection.png "DragSelection")
+
+**Multiple Selection:** We can select multiple units clicking the left button and dragging along the screen, creating a selection box in which every unit behind it will be selected. 
+
+![DragSelection](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Left.png "DragSelection")
+
+------
+
+![ActionButton](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Selection_Icon.png "ActionButton")
+
+**Action:** If we have a unit or units selected the right button will activate the action, it can change depending the point of the world we click because there are different possible actions. 
+
+![ActionButton](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Right.png "ActionButton")

@@ -21,3 +21,13 @@ The camera controller is placed in the sky with a wide view of the world, the pl
 **Panning:** We can rotate the camera locally pivoting in the world center (0, 0, 0). These camera movement lets the player have a 360º view of the map. If we click the zoom mouse button we can access to the action.
 
 ![PanMovement](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Pan.png "Panning")
+
+------
+
+![Zoom](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Zoom_Lens.png "ZoomLens")
+
+**Zoom:** We can zoom the camera to the ground or to the sky if we prefer a detailed view of the game or a wide view to manage better the battlefield, is up to the player in every moment. This action is controlled by the zoom mouse button but this time we have to roll it. 
+
+![Zoom](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Zoom.png "ZoomButton")
+
+------

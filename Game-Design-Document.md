@@ -1,15 +1,15 @@
 # Index
-
-* [Story & Game Flow][story]
-* [Character Datasheets][datasheets]
-* [Game Mechanics][mechanics]
-* [Screen Flow, Menus & Interfaces][menus]
-* [Game Feedback][feedback]
-* [Flows & Microflows][flows]
-* [Types of Fun & Types of Player][types]
-* [Game References][references]
-  * [Concept Art][concepts]
-  * [Mockups][mockups]
+* [Home][home]
+  * [Story & Game Flow][story]
+  * [Character Datasheets][datasheets]
+  * [Game Mechanics][mechanics]
+  * [Screen Flow, Menus & Interfaces][menus]
+  * [Game Feedback][feedback]
+  * [Flows & Microflows][flows]
+  * [Types of Fun & Types of Player][types]
+  * [Game References][references]
+    * [Concept Art][concepts]
+    * [Mockups][mockups]
 
 [story]: https://github.com/GoldenArmor/HostileKingdom/wiki/Story-&-Game-Flow
 [datasheets]: https://github.com/GoldenArmor/HostileKingdom/wiki/Character-Datasheets

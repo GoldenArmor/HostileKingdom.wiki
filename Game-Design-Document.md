@@ -1,5 +1,8 @@
 # Index
 * [Home][home]
+
+------
+
 * [Story & Game Flow][story]
 * [Character Datasheets][datasheets]
 * [Game Mechanics][mechanics]
@@ -8,8 +11,11 @@
 * [Flows & Microflows][flows]
 * [Types of Fun & Types of Player][types]
 * [Game References][references]
-  * [Concept Art][concepts]
-  * [Mockups][mockups]
+
+------
+
+* [Concept Art][concepts]
+* [Mockups][mockups]
 
 [home]: https://github.com/GoldenArmor/HostileKingdom/wiki
 [story]: https://github.com/GoldenArmor/HostileKingdom/wiki/Story-&-Game-Flow

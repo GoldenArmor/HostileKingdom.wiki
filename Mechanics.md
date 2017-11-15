@@ -44,7 +44,7 @@ The main mechanic system involves the player into the playable units behaviour w
 
 **Solo Selection:** We can click on every game unit to see its stats (in case of the enemies), or access its controller (in case of the playable units) to get full control of its behaviour. This action is called clicking the left button of the mouse. 
 
-![Selection](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Click.png "Selection")
+![Selection](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Mouse_Left.png "Selection")
 
 ------
 

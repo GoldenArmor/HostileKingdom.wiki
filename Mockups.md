@@ -1,6 +1,6 @@
 ### Start Menu Mockup
 
-//![StartMenu](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Enviroment.png "StartMenu")
+![StartMenu](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Mockups_Start.png "StartMenu")
 
 ------
 

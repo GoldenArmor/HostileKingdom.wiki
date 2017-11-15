@@ -1,5 +1,7 @@
 Welcome to the HostileKingdom wiki!
 
+![Logo](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Logo.png "Logo")
+
 ### Synopsis
 
 The Hostile Kingdom it's a sacred spread of lands with millions of strange creatures, magic castles & legendary monsters.

@@ -1,3 +1,5 @@
+# Index
+
 * [Story & Game Flow][story]
 * [Character Datasheets][datasheets]
 * [Game Mechanics][mechanics]

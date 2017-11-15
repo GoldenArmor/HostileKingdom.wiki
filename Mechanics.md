@@ -14,6 +14,8 @@ The camera controller is placed in the sky with a wide view of the world, the pl
 
 ![CraneMovement](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Black_Keyboard_WASD.png "CraneMovement") 
 
+------
+
 ![AxisRotation](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Axis_Rotation.png "AxisRotation")
 
 **Panning:** We can rotate the camera locally pivoting in the world center (0, 0, 0). These camera movement lets the player have a 360º view of the map. If we click the zoom mouse button we can access to the action.

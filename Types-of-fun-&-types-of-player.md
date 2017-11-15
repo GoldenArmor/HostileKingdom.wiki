@@ -14,7 +14,7 @@ The game has some types of fun implemented, the main sensations that want to tra
 
 # Types of player
 
-The game is focused on *Achiever* & *Explorer* player types, the main reasons are:
+The game is focused on _**Achiever**_ & _**Explorer**_ player types, the main reasons are:
 
 * The game pretends to force indirectly the player to explore the map with labyrinths, maybe they end up in a secret zone without knowing it!
 

@@ -1,4 +1,7 @@
 * [Home][home]
+* [Game Design Document][gdd]
+  * [Story & Game Flow][story]
+  * [Character Datasheets
 
 
 

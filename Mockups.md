@@ -12,8 +12,8 @@
 
 ### First Gameplay Mockup
 
-![FirstGameplay](https://github.com/GoldenArmor/HostileKingdom/blob/master/Mockups/Mockups_1.png "Gameplay")
+![FirstGameplay](https://github.com/GoldenArmor/HostileKingdom/blob/master/Mockups/Mockups_Gameplay_01.png "Gameplay")
 
 ### Secondary Gameplay Mockup
 
-![SecondGameplay](https://github.com/GoldenArmor/HostileKingdom/blob/master/Mockups/Mockups_2.png "Gameplay")
+![SecondGameplay](https://github.com/GoldenArmor/HostileKingdom/blob/master/Mockups/Mockups_Gameplay_02.png "Gameplay")

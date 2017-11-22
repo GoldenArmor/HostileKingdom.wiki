@@ -1,6 +1,6 @@
 ### Start Menu Mockup
 
-![StartMenu](blob/master/Mockups/Mockups_Start.png "StartMenu")
+![StartMenu](master/Mockups/Mockups_Start.png "StartMenu")
 
 ------
 

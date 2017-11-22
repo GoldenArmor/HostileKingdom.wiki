@@ -22,3 +22,6 @@
 
 # Controls
 
+More camera & full controls information is available in the [Mechanics page][mechanics]
+
+[mechanics]: https://github.com/GoldenArmor/HostileKingdom/wiki/Mechanics 

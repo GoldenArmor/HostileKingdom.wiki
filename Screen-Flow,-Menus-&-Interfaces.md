@@ -17,8 +17,14 @@ The options menu will have the basic videogame options. The player can apply the
 
 In this menu will be displayed all the saved games with the basic information: saved game date, map zone position, save gameplay screenshot. Also could delete all the saved games if it wants.
 
+### Gameplay Interface
 
+![SecondGameplay](https://github.com/GoldenArmor/HostileKingdom/blob/master/Mockups/Mockups_Gameplay_02.png "Gameplay")
 
+The gameplay UI will have some buttons plus a dynamic minimap in one corner. There will be some cards in the left zone of the screen with every of our units life & skills. We can acces the tavern menu clicking in a little button attached to the minimap. 
 
+### Tavern Interface
+
+The tavern interface lets the player manage some game personalization options, see the world map & location of the units in it. 
 
 ![ScreensFlow](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Screens_Flow.png "ScreensFlow")

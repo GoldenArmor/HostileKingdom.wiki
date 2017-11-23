@@ -25,6 +25,6 @@ The gameplay UI will have some buttons plus a dynamic minimap in one corner. The
 
 ### Tavern Interface
 
-The tavern interface lets the player manage some game personalization options, see the world map & location of the units in it. 
+The tavern interface lets the player manage some game personalization options, see the world map & location of the units in it.
 
 ![ScreensFlow](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Screens_Flow.png "ScreensFlow")

@@ -92,3 +92,11 @@ Some extra mechanics that improve the game flow, the strategy system & basic act
 **Tavern/Map/Inventory:** The player can enter the tavern menu by clicking the key M in the keyboard or the tavern button in the screen with the selection mechanic (*left mouse button*).
 
 ![TavernButton](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Keyboard_TavernMap.png "Tavern Button")
+
+------
+
+![FogButton](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Fog_Icon.png "Fog Button")
+
+**Fog of War:** The playable units will reveal the hidden zones which are below the fog. This mechanic is classic in RTS games to create mistery & more estrategical dificultity because the player cannot have all the information about position of the enemies, secret zones, etc. 
+
+![FogOfWar](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/FogOfWar_Screenshot.png "Fog of War")

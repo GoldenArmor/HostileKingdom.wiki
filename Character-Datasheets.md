@@ -63,7 +63,7 @@ This unit is a basic tank in combat, it will help the player to maintain the tea
 | Slow          | |
 
 * **Golden Shield** in combat has 15% posibilities of improving the company armor by 10% during 5 seconds. (*Passive*, cooldown of 20")
-* **Sorry I'm Drunk** in combat has 5% posibilities of dealing an instant kill to an enemy, bosses are immune to it. (*Passive*, cooldown of 3')
+* **Sorry, I'm Drunk** in combat has 5% posibilities of dealing an instant kill to an enemy, bosses are immune to it. (*Passive*, cooldown of 3')
 
 ------
 

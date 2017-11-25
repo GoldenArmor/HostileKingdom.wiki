@@ -16,6 +16,13 @@
 * Special abilities buttons. 
 * Management of the squad & inventory.
 
+# Characters Style & Personality
+
+* All characters have a mix of dark & funny personality.
+* They are cartoon but proportions are similar to reality. 
+* All of them have unique animations, behaviours, skills & sounds. 
+* All the company units are important, not only the hero. 
+
 # Diablo III
 
 ![DiabloIII](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Reference_02.png "DiabloIII")

@@ -46,7 +46,9 @@ This is the unique playable unit that cannot be changed because its storyflow im
 | strategist    | The Poisoned Beer     |
 
 * **Fortify** makes 5% stronger the allies that are in the Knight's range area. (*Passive*)
+
 * **Knight's Sword** deals 200% damage to a close selected enemy. (*Active*, cooldown of 25")
+
 * **The Poisoned Beer** deals 500% damage in the selected area near the Knight, only works if the company units are together. (*Active*, cooldown of 2') 
 
 ------
@@ -63,6 +65,7 @@ This unit is a basic tank in combat, it will help the player to maintain the tea
 | Slow          | |
 
 * **Golden Shield** in combat has 15% posibilities of improving the company armor by 10% during 5 seconds. (*Passive*, cooldown of 20")
+
 * **Sorry, I'm Drunk** in combat has 5% posibilities of dealing an instant kill to an enemy, bosses are immune to it. (*Passive*, cooldown of 3')
 
 ------
@@ -94,4 +97,6 @@ The noble who has lost all his goods & now is poor has taken another oportunity 
 | Fast          | Foggy Day             |           
 | Multidisciplinar | |
 
-* **Dragon Eye** 
+* **Dragon Eye** in combat has 10% posibilities of dealing 130% attack to the enemy that he is attacking. (*Passive*, cooldown 20")
+
+* **Foggy Day** in combat has 25% posibilities of stun all the enemies in a range area where the center is the enemy that the archer is attacking. (*Passive*, cooldown 3')

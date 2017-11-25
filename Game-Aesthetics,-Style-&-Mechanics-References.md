@@ -1,3 +1,11 @@
+# Game Aesthetics
+
+* The game uses a cartoon style. 
+* Full 3D enviroments & characters.
+* Lots of VFX like particle effects to create a good atmosphere. 
+* Fantastic world with a notorious medieval influence.
+* The game has different zones with concrete ambients. 
+
 # Diablo III
 
 ![DiabloIII](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Reference_02.png "DiabloIII")

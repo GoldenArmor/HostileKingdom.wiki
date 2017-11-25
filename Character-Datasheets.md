@@ -9,11 +9,11 @@ This unit will appear in the forest zone and near the cementery, its resistance 
 
 ![ConceptArt](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Lobo.png "WereWolf") 
 
-| **Stats**     | 
-|:-------------:|                         
-| Really fast   |                         
-| Strong claws  |                         
-| Resistant     |   
+| **Stats**     | **Gameplay**  | 
+|:-------------:|:-------------:|                         
+| Really fast   | Forest Zone   |                        
+| Strong claws  | Cementery Zone |                         
+| Resistant     | Common Enemy  |    
 
 ------ 
 
@@ -24,11 +24,11 @@ This NPC will mainly appear in the cementery zone. The player will see himself s
 
 ![ConceptArt](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Esqueleto.png "Skeleton")
 
-| **Stats**     | 
-|:-------------:|                         
-| Common unit   |                         
-| Clumsy        |                         
-| Fast Attacks  | 
+| **Stats**     | **Gameplay**  | 
+|:-------------:|:-------------:|                         
+| Clumsy        | Cementery Zone |                        
+| Fast Attacks  | Castle Zone   |                         
+| Easy Resurrection | Common Enemy | 
 
 -------    
 

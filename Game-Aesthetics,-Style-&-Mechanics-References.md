@@ -6,6 +6,16 @@
 * Fantastic world with a notorious medieval influence.
 * The game has different zones with concrete ambients. 
 
+# Game Mechanics 
+
+* The mechanics are RTS style plus the habilities of a Hack'n'Slash.
+* Free camera movement.
+* Solo or multiple unit selection. 
+* Movement objective decision.  
+* Attack objective decision.
+* Special abilities buttons. 
+* Management of the squad & inventory.
+
 # Diablo III
 
 ![DiabloIII](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Reference_02.png "DiabloIII")

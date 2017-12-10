@@ -15,7 +15,7 @@ The options menu will have the basic videogame options. The player can apply the
 
 ### Load Game Interface
 
-In this menu will be displayed all the saved games with the basic information: saved game date, map zone position, save gameplay screenshot. Also could delete all the saved games if it wants.
+In this menu will be displayed all the saved games with the basic information: saved game data, map zone position, save gameplay screenshot. Also could delete all the saved games if it wants.
 
 ### Gameplay Interface
 

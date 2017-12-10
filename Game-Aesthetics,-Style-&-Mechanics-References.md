@@ -8,7 +8,7 @@
 
 # Game Mechanics 
 
-* The mechanics are RTS style plus the habilities of a Hack'n'Slash.
+* The mechanics are RTS style plus the abilities of a Hack'n'Slash.
 * Free camera movement.
 * Solo or multiple unit selection. 
 * Movement objective decision.  

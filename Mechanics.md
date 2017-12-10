@@ -6,7 +6,7 @@ The game has RTS-based mechanics, it means that will control the full army & eve
 
 ### Camera Movement
 
-The camera controller is placed in the sky with a wide view of the world, the player is a kind of god. This kind of view gives a range of posibilities quite interesting to make tactical combats. The movements of the camera are: 
+The camera controller is placed in the sky with a wide view of the world, the player is a kind of god. This kind of view gives a range of possibilities quite interesting to make tactical combats. The movements of the camera are: 
 
 ------
 
@@ -97,6 +97,6 @@ Some extra mechanics that improve the game flow, the strategy system & basic act
 
 ![FogButton](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Fog_Icon.png "Fog Button")
 
-**Fog of War:** The playable units will reveal the hidden zones which are below the fog. This mechanic is classic in RTS games to create mistery & more estrategical dificultity because the player cannot have all the information about position of the enemies, secret zones, etc. 
+**Fog of War:** The playable units will reveal the hidden zones which are below the fog. This mechanic is classic in RTS games to create mystery & more estrategical dificultity because the player cannot have all the information about position of the enemies, secret zones, etc. 
 
 ![FogOfWar](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/FogOfWar_Screenshot.png "Fog of War")

@@ -6,10 +6,6 @@
 
 ![Environment](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Enviroment.png "Environment")
 
-### Wolf Concept
-
-![Character](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/props_size_chart.png "Props Size")
-
 ------
 
 ### Forge Concept
@@ -19,6 +15,12 @@
 ### Bridge Concept
 
 ![Prop](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Puente.png "Bridge")
+
+------
+
+### Props Size
+
+![Character](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/props_size_chart.png "Props Size")
 
 ------
 

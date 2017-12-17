@@ -17,6 +17,9 @@
 ![Prop](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/Concept_Puente.png "Bridge")
 
 ------
+### Props Tumbnails
+
+![Character](https://github.com/GoldenArmor/HostileKingdom/blob/master/ConceptArt/props_thumbnails.png "Thumbnails")
 
 ### Props Size
 

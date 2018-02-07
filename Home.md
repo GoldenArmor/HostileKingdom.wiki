@@ -1,6 +1,6 @@
 Welcome to the HostileKingdom wiki!
 
-![Logo](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/Logo.png "Logo")
+![Logo](https://github.com/GoldenArmor/HostileKingdom/blob/master/WikiResources/LogoHostileKingdom.png "Logo")
 
 ### Synopsis
 
